@@ -190,8 +190,8 @@ export const PROJECTS: ProjectItem[] = [
       "Dashboard rekap nilai dan informasi kurikulum jurusan PPLG",
       "Antarmuka modern terintegrasi SweetAlert2 dan Tailwind CSS",
     ],
-    liveDemoUrl: "https://afrizadwi.pplgsmkn4.my.id/laravelAfriza/laravelAfriza/myapp/public/index.php/login",
-    liveDemoLabel: "Portal Login",
+    liveDemoUrl: "https://afrizadwi.pplgsmkn4.my.id/laravelAfriza/laravelAfriza/myapp/public/index.php",
+    liveDemoLabel: "Live Demo",
     githubUrl: "https://github.com/afrizadwi21",
   },
 ];
