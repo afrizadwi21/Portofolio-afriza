@@ -39,7 +39,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="id"
       suppressHydrationWarning
       className={`${bricolageGrotesk.variable} ${jetbrainsMono.variable} antialiased`}
     >

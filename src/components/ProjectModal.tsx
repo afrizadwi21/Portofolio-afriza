@@ -204,8 +204,8 @@ export function ProjectModal({
               >
                 <ChevronLeft className="w-[18px] h-[18px]" />
               </button>
-              <span>
-                {currentIndex + 1} / {PROJECTS.length}
+              <span translate="no">
+                {`${currentIndex + 1} / ${PROJECTS.length}`}
               </span>
               <button
                 type="button"

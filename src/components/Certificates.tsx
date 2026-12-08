@@ -132,15 +132,18 @@ export function Certificates() {
               </div>
 
               {/* Certificate Details */}
-              <div className="p-6 sm:p-8 flex flex-col justify-between h-full gap-6">
+              <div
+                key={current.id}
+                className="p-6 sm:p-8 flex flex-col justify-between h-full gap-6"
+              >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between text-xs font-mono">
                     <span className="inline-flex items-center gap-1.5 text-[var(--acc)] font-medium">
                       <Award className="w-3.5 h-3.5" />
-                      {current.category}
+                      <span>{current.category}</span>
                     </span>
-                    <span className="text-[var(--mut)]">
-                      {currentIndex + 1} / {CERTIFICATES.length}
+                    <span translate="no" className="text-[var(--mut)]">
+                      {`${currentIndex + 1} / ${CERTIFICATES.length}`}
                     </span>
                   </div>
 
