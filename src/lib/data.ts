@@ -221,6 +221,17 @@ export const TECH_LANES: TechLane[] = [
 
 export const CERTIFICATES: CertificateItem[] = [
   {
+    id: "cisco-computer-hardware-basics",
+    title: "Computer Hardware Basics",
+    issuer: "Cisco Networking Academy / SMK Negeri 4 Padalarang",
+    credentialId: "f94708a8-a8fc-43c3-8610-9b7de3c18023",
+    year: "2024",
+    image: "/cert-cisco-hardware.jpg",
+    category: "IT Infrastructure & Hardware",
+    description:
+      "Sertifikasi kompetensi perangkat keras komputer, arsitektur komponen sistem, pemeliharaan, serta diagnostik troubleshooting melalui program resmi Cisco Networking Academy.",
+  },
+  {
     id: "ebdesk-kunjungan-industri",
     title: "Sertifikat Kunjungan Industri PT. eBdesk",
     issuer: "SMK Negeri 4 Padalarang · PT. eBdesk",
