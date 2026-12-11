@@ -7,6 +7,7 @@ interface RevealProps {
   variant?: "up" | "left" | "right" | "zoom";
   delayMs?: number;
   className?: string;
+  eager?: boolean;
 }
 
 export function Reveal({
@@ -14,13 +15,14 @@ export function Reveal({
   variant = "up",
   delayMs = 0,
   className = "",
+  eager = false,
 }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
-    if (!el) return;
+    if (!el || eager) return;
 
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -31,19 +33,23 @@ export function Reveal({
 
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [eager]);
+
+  if (eager) {
+    return <div className={className}>{children}</div>;
+  }
 
   const getTransform = () => {
     if (isVisible) return "none";
     switch (variant) {
       case "left":
-        return "translateX(-52px)";
+        return "translateX(-40px)";
       case "right":
-        return "translateX(52px)";
+        return "translateX(40px)";
       case "zoom":
-        return "scale(0.94) translateY(24px)";
+        return "scale(0.96) translateY(20px)";
       default:
-        return "translateY(26px)";
+        return "translateY(22px)";
     }
   };
 
@@ -53,12 +59,11 @@ export function Reveal({
       style={{
         opacity: isVisible ? 1 : 0,
         transform: getTransform(),
-        filter: isVisible ? "none" : "blur(8px)",
         transition:
-          "opacity 0.85s cubic-bezier(.2,.8,.2,1), transform 0.85s cubic-bezier(.2,.8,.2,1), filter 0.85s cubic-bezier(.2,.8,.2,1)",
+          "opacity 0.7s cubic-bezier(.2,.8,.2,1), transform 0.7s cubic-bezier(.2,.8,.2,1)",
         transitionDelay: `${delayMs}ms`,
       }}
-      className={`motion-reduce:!opacity-100 motion-reduce:!transform-none motion-reduce:!filter-none ${className}`}
+      className={`motion-reduce:!opacity-100 motion-reduce:!transform-none ${className}`}
     >
       {children}
     </div>
