@@ -27,7 +27,7 @@ export function ScrollProgress() {
         transform: `scaleX(${progress})`,
         transformOrigin: "left",
       }}
-      className="fixed top-0 left-0 right-0 h-[3px] z-[70] bg-gradient-to-r from-[var(--acc)] to-[var(--blue)] pointer-events-none transition-transform duration-75 ease-out motion-reduce:hidden"
+      className="fixed top-0 left-0 right-0 h-[4px] z-[70] bg-[var(--acc)] pointer-events-none transition-transform duration-75 ease-out motion-reduce:hidden"
       aria-hidden="true"
     />
   );

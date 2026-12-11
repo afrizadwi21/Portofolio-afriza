@@ -70,7 +70,7 @@ export function ThemeToggle() {
   if (!mounted) {
     return (
       <div
-        className="w-[42px] h-[42px] rounded-xl border border-[var(--line)] bg-[var(--glass)]"
+        className="w-[42px] h-[42px] rounded-xl border-2 border-[var(--ink)] bg-[var(--bg2)]"
         aria-hidden="true"
       />
     );
@@ -83,7 +83,7 @@ export function ThemeToggle() {
       type="button"
       onClick={toggleTheme}
       aria-label="Ganti tema"
-      className="w-[42px] h-[42px] rounded-xl border border-[var(--line)] bg-[var(--glass)] text-[var(--fg)] cursor-pointer flex items-center justify-center transition-all duration-300 hover:border-[var(--acc)] hover:text-[var(--acc)] hover:rotate-12 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)]"
+      className="w-[42px] h-[42px] rounded-xl border-2 border-[var(--ink)] bg-[var(--bg2)] text-[var(--fg)] cursor-pointer flex items-center justify-center transition-all duration-300 hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] hover:rotate-12 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)]"
     >
       {isDark ? <Sun className="w-[18px] h-[18px]" /> : <Moon className="w-[18px] h-[18px]" />}
     </button>
