@@ -112,7 +112,6 @@ export function Certificates() {
                     fill
                     sizes="(max-width: 1024px) 100vw, 650px"
                     className="object-cover object-center pointer-events-none"
-                    priority
                   />
                   {/* Dynamic Specular Glare */}
                   <div

@@ -29,7 +29,6 @@ export function About() {
                   fill
                   sizes="(max-width: 768px) 100vw, 340px"
                   className="object-cover object-top"
-                  priority
                 />
               </div>
               <figcaption className="px-4 py-3 bg-[var(--bg2)] border-t-2 border-[var(--ink)] flex items-center justify-between font-mono text-xs text-[var(--fg)]">

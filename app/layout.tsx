@@ -12,13 +12,13 @@ const caprasimo = Caprasimo({
 const bitter = Bitter({
   variable: "--font-sans-editorial",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
 });
 
 const courierPrime = Courier_Prime({
   variable: "--font-jetbrains-mono",
   subsets: ["latin"],
   weight: ["400", "700"],
+  preload: false,
 });
 
 export const viewport: Viewport = {
