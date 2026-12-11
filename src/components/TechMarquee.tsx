@@ -64,7 +64,7 @@ function MarqueeLaneRow({ lane }: { lane: TechLane }) {
       }}
     >
       <div className="max-w-[1180px] mx-auto px-6 mb-3">
-        <span className="font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-[var(--mut)]">
+        <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--rust-fg)]/85">
           {lane.title}
         </span>
       </div>
@@ -78,9 +78,9 @@ function MarqueeLaneRow({ lane }: { lane: TechLane }) {
             {tripleItems.map((tech, i) => (
               <div
                 key={`${lane.title}-a-${tech}-${i}`}
-                className="flex items-center gap-3.5 mr-3.5 py-2.5 px-5 pl-2.5 rounded-2xl border border-[var(--line)] bg-[var(--glass)] font-medium text-base text-[var(--fg)] whitespace-nowrap transition-all duration-300 hover:border-[var(--acc)] hover:text-[var(--acc)] hover:-translate-y-1 cursor-default"
+                className="poster-card flex items-center gap-3.5 mr-3.5 py-2.5 px-5 pl-2.5 rounded-2xl bg-[var(--bg2)] font-semibold text-base text-[var(--fg)] whitespace-nowrap transition-transform duration-200 hover:-translate-y-1 cursor-default"
               >
-                <span className="w-11 h-11 rounded-xl bg-[var(--bg2)] border border-[var(--line)] flex items-center justify-center shrink-0">
+                <span className="w-11 h-11 rounded-xl bg-[var(--bg)] border border-[var(--ink)] flex items-center justify-center shrink-0">
                   <TechIcon name={tech} />
                 </span>
                 <span>{tech}</span>
@@ -92,9 +92,9 @@ function MarqueeLaneRow({ lane }: { lane: TechLane }) {
             {tripleItems.map((tech, i) => (
               <div
                 key={`${lane.title}-b-${tech}-${i}`}
-                className="flex items-center gap-3.5 mr-3.5 py-2.5 px-5 pl-2.5 rounded-2xl border border-[var(--line)] bg-[var(--glass)] font-medium text-base text-[var(--fg)] whitespace-nowrap transition-all duration-300 hover:border-[var(--acc)] hover:text-[var(--acc)] hover:-translate-y-1 cursor-default"
+                className="poster-card flex items-center gap-3.5 mr-3.5 py-2.5 px-5 pl-2.5 rounded-2xl bg-[var(--bg2)] font-semibold text-base text-[var(--fg)] whitespace-nowrap transition-transform duration-200 hover:-translate-y-1 cursor-default"
               >
-                <span className="w-11 h-11 rounded-xl bg-[var(--bg2)] border border-[var(--line)] flex items-center justify-center shrink-0">
+                <span className="w-11 h-11 rounded-xl bg-[var(--bg)] border border-[var(--ink)] flex items-center justify-center shrink-0">
                   <TechIcon name={tech} />
                 </span>
                 <span>{tech}</span>

@@ -59,23 +59,23 @@ export function ProjectModal({
     >
       <div
         style={{ "--project-color": project.color } as React.CSSProperties}
-        className="relative w-full max-w-[920px] max-h-[90vh] overflow-y-auto border border-[var(--line)] rounded-2xl bg-[var(--bg2)] grid grid-cols-1 md:grid-cols-2"
+        className="poster-card relative w-full max-w-[920px] max-h-[90vh] overflow-y-auto rounded-2xl bg-[var(--bg2)] grid grid-cols-1 md:grid-cols-2"
       >
         {/* Close Button */}
         <button
           type="button"
           onClick={onClose}
           aria-label="Tutup preview"
-          className="absolute top-4 right-4 z-20 w-[42px] h-[42px] rounded-xl border border-[var(--line)] bg-[var(--glass)] text-[var(--fg)] flex items-center justify-center hover:rotate-90 hover:border-[var(--project-color)] hover:text-[var(--project-color)] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)] cursor-pointer"
+          className="absolute top-4 right-4 z-20 w-[42px] h-[42px] rounded-xl border-2 border-[var(--ink)] bg-[var(--bg)] text-[var(--fg)] flex items-center justify-center hover:rotate-90 hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)] cursor-pointer"
         >
           <X className="w-[18px] h-[18px]" />
         </button>
 
         {/* Visual Mockup Column */}
-        <div className="min-h-[280px] md:min-h-[420px] flex flex-col justify-center p-6 md:p-8 bg-[radial-gradient(circle_at_30%_20%,color-mix(in_srgb,var(--project-color)_18%,transparent),transparent_65%),var(--glass)] border-b md:border-b-0 md:border-r border-[var(--line)]">
+        <div className="min-h-[280px] md:min-h-[420px] flex flex-col justify-center p-6 md:p-8 bg-[var(--bg)] border-b-2 md:border-b-0 md:border-r-2 border-[var(--ink)]">
           {project.image ? (
             <div className="w-full space-y-3">
-              <div className="relative w-full aspect-[16/10] rounded-xl overflow-hidden border border-[var(--line)] bg-[var(--bg)] shadow-md">
+              <div className="relative w-full aspect-[16/10] rounded-xl overflow-hidden border-2 border-[var(--ink)] bg-[var(--bg2)]">
                 <Image
                   src={project.image}
                   alt={project.name}
@@ -124,10 +124,10 @@ export function ProjectModal({
         {/* Project Info Column */}
         <div className="p-6 md:p-8 flex flex-col justify-between">
           <div className="space-y-4">
-            <span className="font-mono text-xs uppercase tracking-wider text-[var(--project-color)] font-medium">
+            <span className="font-mono text-xs uppercase tracking-wider text-[var(--acc)] font-bold">
               {project.category}
             </span>
-            <h3 className="text-3xl md:text-4xl font-semibold tracking-[-0.035em] text-[var(--fg)]">
+            <h3 className="font-display text-3xl md:text-4xl text-[var(--fg)]">
               {project.name}
             </h3>
             <p className="text-[var(--mut)] text-sm md:text-base leading-relaxed">
@@ -139,7 +139,7 @@ export function ProjectModal({
               {project.tags.map((tag) => (
                 <span
                   key={tag}
-                  className="font-mono text-xs px-2.5 py-1 rounded-md border border-[var(--line)] bg-[var(--glass)] text-[var(--mut)]"
+                  className="font-mono text-xs px-2.5 py-1 rounded-md border border-[var(--ink)] bg-[var(--bg)] text-[var(--fg)]"
                 >
                   {tag}
                 </span>
@@ -161,7 +161,7 @@ export function ProjectModal({
           </div>
 
           {/* Action buttons & pagination */}
-          <div className="pt-6 mt-6 border-t border-[var(--line)] flex flex-wrap items-center gap-3">
+          <div className="pt-6 mt-6 border-t-2 border-[var(--ink)] flex flex-wrap items-center gap-3">
             <a
               href={project.liveDemoUrl || "#"}
               target={project.liveDemoUrl && project.liveDemoUrl !== "#" ? "_blank" : undefined}
@@ -169,7 +169,7 @@ export function ProjectModal({
               onClick={(e) => {
                 if (!project.liveDemoUrl || project.liveDemoUrl === "#") e.preventDefault();
               }}
-              className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold transition-opacity duration-200 ${
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold border-2 border-[var(--ink)] transition-opacity duration-200 ${
                 !project.liveDemoUrl || project.liveDemoUrl === "#"
                   ? "bg-[var(--line)] text-[var(--mut)] cursor-not-allowed"
                   : "bg-[var(--acc)] text-[var(--acc-ink)] hover:opacity-90"
@@ -182,7 +182,7 @@ export function ProjectModal({
               href={project.githubUrl || "https://github.com/afrizadwi21"}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold border border-[var(--line)] text-[var(--fg)] hover:bg-[var(--glass)] transition-transform duration-200 hover:-translate-y-0.5"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-bold border-2 border-[var(--ink)] bg-[var(--bg)] text-[var(--fg)] hover:bg-[var(--mustard)] hover:text-[var(--mustard-fg)] transition-colors duration-200"
             >
               <span className="w-4 h-4 flex items-center justify-center">
                 <TechIcon name="GitHub" />
@@ -200,18 +200,18 @@ export function ProjectModal({
                   )
                 }
                 aria-label="Sebelumnya"
-                className="w-[42px] h-[42px] rounded-xl border border-[var(--line)] bg-[var(--glass)] flex items-center justify-center text-[var(--fg)] hover:border-[var(--project-color)] hover:text-[var(--project-color)] transition-colors cursor-pointer"
+                className="w-[42px] h-[42px] rounded-xl border-2 border-[var(--ink)] bg-[var(--bg)] flex items-center justify-center text-[var(--fg)] hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] transition-colors cursor-pointer"
               >
                 <ChevronLeft className="w-[18px] h-[18px]" />
               </button>
-              <span translate="no">
+              <span translate="no" className="font-bold text-[var(--fg)]">
                 {`${currentIndex + 1} / ${PROJECTS.length}`}
               </span>
               <button
                 type="button"
                 onClick={() => onNavigate((currentIndex + 1) % PROJECTS.length)}
                 aria-label="Berikutnya"
-                className="w-[42px] h-[42px] rounded-xl border border-[var(--line)] bg-[var(--glass)] flex items-center justify-center text-[var(--fg)] hover:border-[var(--project-color)] hover:text-[var(--project-color)] transition-colors cursor-pointer"
+                className="w-[42px] h-[42px] rounded-xl border-2 border-[var(--ink)] bg-[var(--bg)] flex items-center justify-center text-[var(--fg)] hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] transition-colors cursor-pointer"
               >
                 <ChevronRight className="w-[18px] h-[18px]" />
               </button>

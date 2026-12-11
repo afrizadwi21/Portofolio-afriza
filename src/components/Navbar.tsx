@@ -53,24 +53,24 @@ export function Navbar() {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-50 pt-[env(safe-area-inset-top,0px)] backdrop-blur-xl bg-[color-mix(in_srgb,var(--bg)_80%,transparent)] border-b border-[var(--line)] w-full max-w-full">
+      <header className="fixed inset-x-0 top-0 z-50 pt-[env(safe-area-inset-top,0px)] bg-[var(--bg)] border-b-2 border-[var(--ink)] w-full max-w-full">
         <div className="max-w-[1180px] w-full mx-auto px-4 sm:px-6 h-[68px] flex items-center justify-between">
           <Link
             href="#home"
             onClick={() => setMobileOpen(false)}
-            className="font-bold tracking-[0.16em] text-[15px] flex items-center gap-2.5 hover:opacity-90 transition-opacity shrink-0"
+            className="font-display tracking-[0.04em] text-lg flex items-center gap-2.5 text-[var(--fg)] hover:text-[var(--acc)] transition-colors shrink-0"
           >
-            <div className="relative w-7 h-7 rounded-lg overflow-hidden border border-[var(--line)] bg-[var(--bg2)] flex items-center justify-center shrink-0">
+            <div className="relative w-8 h-8 rounded-lg overflow-hidden border-2 border-[var(--ink)] bg-[var(--bg2)] flex items-center justify-center shrink-0">
               <Image
-                src="/Logotitle.png"
+                src="/logo-256.png"
                 alt="Logo Afriza"
                 fill
-                sizes="28px"
+                sizes="32px"
                 className="object-cover"
                 priority
               />
             </div>
-            <span>AFRIZA</span>
+            <span>Afriza</span>
           </Link>
 
           {/* Desktop Links */}
@@ -81,10 +81,10 @@ export function Navbar() {
                 <a
                   key={item.href}
                   href={item.href}
-                  className={`px-3.5 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
+                  className={`px-3.5 py-1.5 rounded-full text-sm font-semibold border-2 transition-colors duration-200 ${
                     isActive
-                      ? "text-[var(--fg)] bg-[var(--glass)]"
-                      : "text-[var(--mut)] hover:text-[var(--fg)] hover:bg-[var(--glass)]"
+                      ? "bg-[var(--acc)] text-[var(--acc-ink)] border-[var(--ink)]"
+                      : "border-transparent text-[var(--mut)] hover:text-[var(--fg)] hover:border-[var(--ink)]"
                   }`}
                 >
                   {item.label}
@@ -99,7 +99,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => setMobileOpen(!mobileOpen)}
-              className="md:hidden w-[40px] h-[40px] sm:w-[42px] sm:h-[42px] rounded-xl border border-[var(--line)] bg-[var(--glass)] text-[var(--fg)] flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)] shrink-0 cursor-pointer"
+              className="md:hidden w-[40px] h-[40px] sm:w-[42px] sm:h-[42px] rounded-xl border-2 border-[var(--ink)] bg-[var(--bg2)] text-[var(--fg)] flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)] shrink-0 cursor-pointer"
               aria-label={mobileOpen ? "Tutup menu" : "Buka menu"}
               aria-expanded={mobileOpen}
             >

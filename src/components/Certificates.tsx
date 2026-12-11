@@ -44,7 +44,7 @@ export function Certificates() {
   const current = CERTIFICATES[currentIndex];
 
   return (
-    <section id="certificates" className="py-24 relative border-t border-[var(--line)] overflow-hidden">
+    <section id="certificates" className="py-24 bg-[var(--bg)] border-b-2 border-[var(--ink)] relative overflow-hidden">
       <div className="max-w-[1180px] w-full mx-auto px-4 sm:px-6">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
@@ -59,7 +59,7 @@ export function Certificates() {
               href={PROFILE_DATA.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold border border-[var(--line)] text-[var(--fg)] hover:border-[var(--acc)] hover:text-[var(--acc)] transition-colors"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold border-2 border-[var(--ink)] bg-[var(--bg2)] text-[var(--fg)] hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] transition-colors"
             >
               <LinkedInIcon className="w-3.5 h-3.5" />
               <span>Semua di LinkedIn</span>
@@ -71,7 +71,7 @@ export function Certificates() {
                 type="button"
                 onClick={prev}
                 aria-label="Sertifikat sebelumnya"
-                className="w-10 h-10 rounded-full border border-[var(--line)] flex items-center justify-center text-[var(--fg)] hover:bg-[var(--glass)] hover:border-[var(--acc)] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)]"
+                className="w-10 h-10 rounded-full border-2 border-[var(--ink)] bg-[var(--bg2)] flex items-center justify-center text-[var(--fg)] hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)]"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
@@ -79,7 +79,7 @@ export function Certificates() {
                 type="button"
                 onClick={next}
                 aria-label="Sertifikat berikutnya"
-                className="w-10 h-10 rounded-full border border-[var(--line)] flex items-center justify-center text-[var(--fg)] hover:bg-[var(--glass)] hover:border-[var(--acc)] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)]"
+                className="w-10 h-10 rounded-full border-2 border-[var(--ink)] bg-[var(--bg2)] flex items-center justify-center text-[var(--fg)] hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)]"
               >
                 <ChevronRight className="w-4 h-4" />
               </button>
@@ -89,10 +89,10 @@ export function Certificates() {
 
         {/* 1 Row Carousel Card */}
         <Reveal variant="zoom">
-          <div className="relative border border-[var(--line)] rounded-2xl bg-[var(--bg2)] overflow-hidden">
+          <div className="poster-card relative rounded-2xl bg-[var(--bg2)] overflow-hidden">
             <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] items-center">
               {/* Preview Image with 3D Tilt Effect */}
-              <div className="p-4 sm:p-6 lg:p-8 flex items-center justify-center [perspective:1000px] border-b lg:border-b-0 lg:border-r border-[var(--line)]">
+              <div className="p-4 sm:p-6 lg:p-8 flex items-center justify-center [perspective:1000px] border-b-2 lg:border-b-0 lg:border-r-2 border-[var(--ink)] bg-[var(--mustard)]/25">
                 <button
                   ref={cardRef}
                   type="button"
@@ -103,7 +103,7 @@ export function Certificates() {
                     transform: `rotateX(${rotate.x}deg) rotateY(${rotate.y}deg)`,
                     transition: rotate.x === 0 ? "transform 0.5s ease" : "transform 0.08s ease-out",
                   }}
-                  className="group relative w-full aspect-[16/10] bg-[var(--bg)] rounded-xl border border-[var(--line)] overflow-hidden cursor-zoom-in text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)] will-change-transform [transform-style:preserve-3d]"
+                  className="group relative w-full aspect-[16/10] bg-[var(--bg)] rounded-xl border-2 border-[var(--ink)] overflow-hidden cursor-zoom-in text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)] will-change-transform [transform-style:preserve-3d]"
                   aria-label={`Lihat ukuran penuh ${current.title}`}
                 >
                   <Image
@@ -147,13 +147,13 @@ export function Certificates() {
                     </span>
                   </div>
 
-                  <h3 className="text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-[var(--fg)]">
+                  <h3 className="font-display text-xl sm:text-2xl text-[var(--fg)]">
                     {current.title}
                   </h3>
 
                   <div className="font-mono text-xs text-[var(--mut)] space-y-1 py-1">
-                    <div>Penerbit: <span className="text-[var(--fg)]">{current.issuer}</span> ({current.year})</div>
-                    <div>Credential ID: <span className="text-[var(--fg)]">{current.credentialId}</span></div>
+                    <div>Penerbit: <span className="text-[var(--fg)] font-bold">{current.issuer}</span> ({current.year})</div>
+                    <div>Credential ID: <span className="text-[var(--fg)] font-bold">{current.credentialId}</span></div>
                   </div>
 
                   <p className="text-sm text-[var(--mut)] leading-relaxed">
@@ -161,13 +161,13 @@ export function Certificates() {
                   </p>
                 </div>
 
-                <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-[var(--line)]">
+                <div className="flex flex-wrap items-center gap-3 pt-4 border-t-2 border-[var(--ink)]">
                   {current.verifyUrl && (
                     <a
                       href={current.verifyUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold bg-[var(--acc)] text-[var(--acc-ink)] transition-opacity hover:opacity-90"
+                      className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold border-2 border-[var(--ink)] bg-[var(--acc)] text-[var(--acc-ink)] transition-opacity hover:opacity-90"
                     >
                       <ExternalLink className="w-3.5 h-3.5" />
                       Verifikasi Kredensial
@@ -176,7 +176,7 @@ export function Certificates() {
                   <button
                     type="button"
                     onClick={() => setActiveCert(current)}
-                    className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold border border-[var(--line)] text-[var(--fg)] hover:bg-[var(--glass)] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold border-2 border-[var(--ink)] bg-[var(--bg)] text-[var(--fg)] hover:bg-[var(--mustard)] hover:text-[var(--mustard-fg)] transition-colors cursor-pointer"
                   >
                     Lihat Dokumen
                   </button>
@@ -197,15 +197,15 @@ export function Certificates() {
           aria-label={activeCert.title}
         >
           <div
-            className="relative max-w-4xl w-full max-h-[90vh] bg-[var(--bg)] border border-[var(--line)] rounded-2xl p-4 overflow-auto flex flex-col items-center gap-4"
+            className="poster-card relative max-w-4xl w-full max-h-[90vh] bg-[var(--bg)] rounded-2xl p-4 overflow-auto flex flex-col items-center gap-4"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="w-full flex items-center justify-between border-b border-[var(--line)] pb-3 px-1">
-              <span className="text-sm font-semibold text-[var(--fg)]">{activeCert.title}</span>
+            <div className="w-full flex items-center justify-between border-b-2 border-[var(--ink)] pb-3 px-1">
+              <span className="font-display text-base text-[var(--fg)]">{activeCert.title}</span>
               <button
                 type="button"
                 onClick={() => setActiveCert(null)}
-                className="px-3 py-1 rounded-md text-xs font-mono border border-[var(--line)] text-[var(--mut)] hover:text-[var(--fg)] cursor-pointer"
+                className="px-3 py-1 rounded-md text-xs font-mono font-bold border-2 border-[var(--ink)] bg-[var(--bg2)] text-[var(--fg)] hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] cursor-pointer"
               >
                 Tutup (Esc)
               </button>

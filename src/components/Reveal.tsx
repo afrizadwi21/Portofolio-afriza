@@ -99,7 +99,7 @@ export function TitleReveal({
   return (
     <h2
       ref={ref}
-      className={`text-balance font-semibold tracking-[-0.035em] text-[clamp(34px,5.4vw,64px)] leading-[1.05] ${className}`}
+      className={`text-balance font-display text-[clamp(34px,5.2vw,62px)] leading-[1.06] ${className}`}
     >
       {words.map((word, i) => {
         const isHighlight =

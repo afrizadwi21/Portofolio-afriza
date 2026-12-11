@@ -1,18 +1,24 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, JetBrains_Mono } from "next/font/google";
+import { Caprasimo, Bitter, Courier_Prime } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import "./globals.css";
 
-const bricolageGrotesk = Bricolage_Grotesque({
+const caprasimo = Caprasimo({
+  variable: "--font-display-retro",
+  subsets: ["latin"],
+  weight: ["400"],
+});
+
+const bitter = Bitter({
   variable: "--font-sans-editorial",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const courierPrime = Courier_Prime({
   variable: "--font-jetbrains-mono",
   subsets: ["latin"],
-  weight: ["400", "500", "700"],
+  weight: ["400", "700"],
 });
 
 export const viewport: Viewport = {
@@ -26,9 +32,9 @@ export const metadata: Metadata = {
   description:
     "Portfolio of M. Afriza Dwi I, a Web Developer Student & Aspiring Full-Stack Developer at SMK Negeri 4 Padalarang.",
   icons: {
-    icon: "/Logotitle.png",
-    shortcut: "/Logotitle.png",
-    apple: "/Logotitle.png",
+    icon: "/logo-256.png",
+    shortcut: "/logo-256.png",
+    apple: "/logo-256.png",
   },
 };
 
@@ -41,12 +47,12 @@ export default function RootLayout({
     <html
       lang="id"
       suppressHydrationWarning
-      className={`${bricolageGrotesk.variable} ${jetbrainsMono.variable} antialiased`}
+      className={`${caprasimo.variable} ${bitter.variable} ${courierPrime.variable} antialiased`}
     >
       <body className="min-h-screen flex flex-col">
         <ThemeProvider
           attribute="data-theme"
-          defaultTheme="system"
+          defaultTheme="light"
           enableSystem
           disableTransitionOnChange
         >

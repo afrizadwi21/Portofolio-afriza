@@ -41,18 +41,18 @@ export function CodePlayground() {
   };
 
   return (
-    <div className="mono bg-[var(--bg2)] border border-[var(--line)] rounded-2xl overflow-hidden transition-transform duration-300 hover:-translate-y-0.5">
-      <div className="flex items-center gap-2 px-4 py-3 border-b border-[var(--line)] text-[11px] text-[var(--mut)]">
-        <span className="w-2.5 h-2.5 rounded-full bg-[var(--line)]" />
-        <span className="w-2.5 h-2.5 rounded-full bg-[var(--line)]" />
-        <span className="w-2.5 h-2.5 rounded-full bg-[var(--line)]" />
-        <span className="ml-1 text-[var(--fg)] font-medium">afriza.ts</span>
+    <div className="mono poster-card bg-[var(--bg2)] rounded-2xl overflow-hidden">
+      <div className="flex items-center gap-2 px-4 py-3 border-b-2 border-[var(--ink)] bg-[var(--bg)] text-[11px] text-[var(--mut)]">
+        <span className="w-2.5 h-2.5 rounded-full bg-[var(--acc)] border border-[var(--ink)]" />
+        <span className="w-2.5 h-2.5 rounded-full bg-[var(--mustard)] border border-[var(--ink)]" />
+        <span className="w-2.5 h-2.5 rounded-full bg-[var(--blue)] border border-[var(--ink)]" />
+        <span className="ml-1 text-[var(--fg)] font-bold">afriza.ts</span>
         <div className="ml-auto flex items-center gap-1.5">
           <button
             type="button"
             onClick={reset}
             aria-label="Reset code"
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md border border-[var(--line)] text-[var(--mut)] hover:text-[var(--fg)] hover:bg-[var(--glass)] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md border border-[var(--ink)] bg-[var(--bg2)] text-[var(--fg)] hover:bg-[var(--bg)] transition-colors cursor-pointer"
           >
             <RotateCcw className="w-3 h-3" /> Reset
           </button>
@@ -60,7 +60,7 @@ export function CodePlayground() {
             type="button"
             onClick={() => run(code)}
             aria-label="Run code"
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-[var(--acc)] text-[var(--acc-ink)] font-semibold transition-opacity hover:opacity-90 cursor-pointer"
+            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md border border-[var(--ink)] bg-[var(--acc)] text-[var(--acc-ink)] font-bold transition-opacity hover:opacity-90 cursor-pointer"
           >
             <Play className="w-3 h-3 fill-current" /> Run
           </button>
@@ -78,18 +78,18 @@ export function CodePlayground() {
         className="w-full p-4 bg-transparent text-[12.5px] leading-[1.7] text-[var(--fg)] resize-y focus:outline-none focus:bg-[var(--bg)]/40 font-mono"
       />
 
-      <div className="border-t border-[var(--line)] bg-[var(--bg)]/60 px-4 py-3 text-[12px] leading-[1.6]">
+      <div className="border-t-2 border-[var(--ink)] bg-[var(--bg)] px-4 py-3 text-[12px] leading-[1.6]">
         <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.06em] text-[var(--mut)] mb-1.5">
           <span>Output Console</span>
-          <span className={result.error ? "text-red-400" : "text-[var(--acc)]"}>{result.error ? "Error" : "Live"}</span>
+          <span className={result.error ? "text-[var(--rust)] font-bold" : "text-[var(--blue)] font-bold"}>{result.error ? "Error" : "Live"}</span>
         </div>
         {result.error ? (
-          <pre className="text-red-400 whitespace-pre-wrap break-words font-mono">{result.error}</pre>
+          <pre className="text-[var(--rust)] whitespace-pre-wrap break-words font-mono">{result.error}</pre>
         ) : (
           <div className="space-y-1">
             {result.logs.map((line, i) => (
               <div key={i} className="flex items-start gap-2 text-[var(--fg)]">
-                <span className="text-[var(--acc)] select-none">&gt;</span>
+                <span className="text-[var(--acc)] font-bold select-none">&gt;</span>
                 <span className="whitespace-pre-wrap break-words">{line}</span>
               </div>
             ))}
