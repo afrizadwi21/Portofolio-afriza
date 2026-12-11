@@ -9,8 +9,9 @@
   --ink: #2b1810;
   --line: rgba(43, 24, 16, 0.24);
   --glass: rgba(43, 24, 16, 0.06);
-  --acc: #b8400f;
+  --acc: #a93a0c;
   --acc-ink: #fbf3dc;
+  --hl: #0b4340;
   --blue: #0e4f4c;
   --mustard: #e9a820;
   --mustard-fg: #2b1810;
@@ -32,6 +33,7 @@
   --glass: rgba(243, 230, 198, 0.07);
   --acc: #ff7a3d;
   --acc-ink: #1f130d;
+  --hl: #ff7a3d;
   --blue: #3cc4b4;
   --mustard: #3a260e;
   --mustard-fg: #f3e6c6;

@@ -62,7 +62,7 @@ export function Hero() {
           <Reveal delayMs={70}>
             <h1 className="font-display text-[clamp(40px,5.6vw,74px)] leading-[1.04] text-balance">
               Building Digital{" "}
-              <span className="text-[var(--acc)] block">Experiences</span> Through{" "}
+              <span className="text-[var(--hl)] block">Experiences</span> Through{" "}
               <em className="not-italic text-[var(--blue)] underline decoration-4 underline-offset-8">
                 Code.
               </em>
