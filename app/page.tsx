@@ -1,18 +1,23 @@
 "use client";
 
 import React, { useState } from "react";
+import dynamic from "next/dynamic";
 import { ScrollProgress } from "../src/components/ScrollProgress";
 import { Navbar } from "../src/components/Navbar";
 import { Hero } from "../src/components/Hero";
 import { About } from "../src/components/About";
 import { Projects } from "../src/components/Projects";
-import { ProjectModal } from "../src/components/ProjectModal";
 import { TechMarquee } from "../src/components/TechMarquee";
 import { Journey } from "../src/components/Journey";
 import { Certificates } from "../src/components/Certificates";
 import { Contact } from "../src/components/Contact";
 import { Footer } from "../src/components/Footer";
 import { ProjectItem, PROJECTS } from "../src/lib/data";
+
+const ProjectModal = dynamic(
+  () => import("../src/components/ProjectModal").then((m) => m.ProjectModal),
+  { ssr: false }
+);
 
 export default function Home() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(
