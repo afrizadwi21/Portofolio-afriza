@@ -33,7 +33,7 @@ export default function Home() {
         <About />
         <Projects onSelectProject={(proj) => setSelectedProject(proj)} />
 
-        <section id="skills" className="py-16 relative overflow-hidden">
+        <section id="skills" className="py-16 bg-[var(--rust)] text-[var(--rust-fg)] border-b-2 border-[var(--ink)] relative overflow-hidden">
           <div className="max-w-[1180px] mx-auto px-6">
             <TechMarquee />
             <Journey />

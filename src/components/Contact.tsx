@@ -8,22 +8,16 @@ import { TechIcon, LinkedInIcon } from "../lib/icons";
 
 export function Contact() {
   return (
-    <section id="contact" className="py-28 text-center relative overflow-hidden">
-      {/* Background ambient orb */}
-      <div
-        className="orb absolute left-1/2 top-[30%] -translate-x-1/2 w-[520px] h-[520px] rounded-full blur-[90px] bg-[var(--acc)] opacity-[0.08] pointer-events-none animate-[floatOrb_14s_ease-in-out_infinite]"
-        aria-hidden="true"
-      />
-
+    <section id="contact" className="py-24 bg-[var(--mustard)] text-[var(--mustard-fg)] text-center relative overflow-hidden">
       <div className="max-w-[1180px] w-full mx-auto px-4 sm:px-6 relative z-10">
         <TitleReveal
           text="Have an idea? Let’s build something meaningful."
           highlightWord="meaningful."
-          className="max-w-[14ch] mx-auto mb-6 !text-[clamp(40px,7vw,92px)] !leading-[1.02]"
+          className="max-w-[14ch] mx-auto mb-6 !text-[clamp(40px,6.8vw,86px)] !leading-[1.04]"
         />
 
         <Reveal delayMs={200}>
-          <p className="max-w-[48ch] mx-auto mb-9 text-[var(--mut)] text-lg leading-relaxed">
+          <p className="max-w-[48ch] mx-auto mb-9 text-[var(--mustard-fg)]/90 text-lg leading-relaxed font-medium">
             Open to internships, collaborations and conversations about code.
           </p>
         </Reveal>
@@ -31,7 +25,7 @@ export function Contact() {
         <Reveal delayMs={300}>
           <a
             href={`mailto:${PROFILE_DATA.email}`}
-            className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full font-semibold text-base bg-[var(--acc)] text-[var(--acc-ink)] transition-colors duration-200 hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)]"
+            className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full font-bold text-base bg-[var(--bg2)] text-[var(--fg)] border-2 border-[var(--ink)] transition-colors duration-200 hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ink)]"
           >
             Contact Me <ArrowRight className="w-4 h-4" />
           </a>
@@ -42,7 +36,7 @@ export function Contact() {
           <div className="flex flex-wrap gap-3 justify-center items-center mt-12">
             <a
               href={`mailto:${PROFILE_DATA.email}`}
-              className="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl border border-[var(--line)] bg-[var(--glass)] text-sm font-medium text-[var(--fg)] transition-all duration-300 hover:border-[var(--acc)] hover:text-[var(--acc)] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)]"
+              className="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl border-2 border-[var(--ink)] bg-[var(--bg2)] text-sm font-semibold text-[var(--fg)] transition-all duration-200 hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ink)]"
             >
               <Mail className="w-4 h-4" />
               <span>{PROFILE_DATA.email}</span>
@@ -52,7 +46,7 @@ export function Contact() {
               href={PROFILE_DATA.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl border border-[var(--line)] bg-[var(--glass)] text-sm font-medium text-[var(--fg)] transition-all duration-300 hover:border-[var(--acc)] hover:text-[var(--acc)] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)]"
+              className="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl border-2 border-[var(--ink)] bg-[var(--bg2)] text-sm font-semibold text-[var(--fg)] transition-all duration-200 hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ink)]"
             >
               <span className="w-4 h-4 flex items-center justify-center">
                 <TechIcon name="GitHub" />
@@ -64,7 +58,7 @@ export function Contact() {
               href={PROFILE_DATA.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl border border-[var(--line)] bg-[var(--glass)] text-sm font-medium text-[var(--fg)] transition-all duration-300 hover:border-[var(--acc)] hover:text-[var(--acc)] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--acc)]"
+              className="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl border-2 border-[var(--ink)] bg-[var(--bg2)] text-sm font-semibold text-[var(--fg)] transition-all duration-200 hover:bg-[var(--acc)] hover:text-[var(--acc-ink)] hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ink)]"
             >
               <LinkedInIcon className="w-4 h-4" />
               <span>linkedin.com/in/afrizadwi</span>
