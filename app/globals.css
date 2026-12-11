@@ -1,29 +1,57 @@
 @import "tailwindcss";
 
-:root {
-  --bg: #0b0c0d;
-  --bg2: #131517;
-  --fg: #f4f5f2;
-  --mut: #8b9096;
-  --line: rgba(255, 255, 255, 0.09);
-  --glass: rgba(255, 255, 255, 0.04);
-  --acc: #c6ff3d;
-  --acc-ink: #0b0c0d;
-  --blue: #5b8cff;
+:root,
+[data-theme="light"] {
+  --bg: #f3e6c6;
+  --bg2: #fbf3dc;
+  --fg: #2b1810;
+  --mut: #5c3d2e;
+  --ink: #2b1810;
+  --line: rgba(43, 24, 16, 0.24);
+  --glass: rgba(43, 24, 16, 0.06);
+  --acc: #b8400f;
+  --acc-ink: #fbf3dc;
+  --blue: #0e4f4c;
+  --mustard: #e9a820;
+  --mustard-fg: #2b1810;
+  --teal: #0e4f4c;
+  --teal-fg: #fbf3dc;
+  --rust: #9b330b;
+  --rust-fg: #fbf3dc;
+  --orange: #d4501c;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #1f130d;
+  --bg2: #2a1b13;
+  --fg: #f3e6c6;
+  --mut: #d1bc9a;
+  --ink: #f3e6c6;
+  --line: rgba(243, 230, 198, 0.22);
+  --glass: rgba(243, 230, 198, 0.07);
+  --acc: #ff7a3d;
+  --acc-ink: #1f130d;
+  --blue: #3cc4b4;
+  --mustard: #3a260e;
+  --mustard-fg: #f3e6c6;
+  --teal: #0e3533;
+  --teal-fg: #f3e6c6;
+  --rust: #3c180d;
+  --rust-fg: #f3e6c6;
+  --orange: #ff7a3d;
   color-scheme: dark;
 }
 
-[data-theme="light"] {
-  --bg: #f5f6f2;
-  --bg2: #ffffff;
-  --fg: #0e0f10;
-  --mut: #5d6269;
-  --line: rgba(0, 0, 0, 0.12);
-  --glass: rgba(0, 0, 0, 0.04);
-  --acc: #4d7a00;
-  --acc-ink: #ffffff;
-  --blue: #2f5bd8;
-  color-scheme: light;
+.font-display {
+  font-family: var(--font-display-retro), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.poster-card {
+  border: 2px solid var(--ink);
+  box-shadow: 0 2px 0 rgba(43, 24, 16, 0.14);
 }
 
 html {
