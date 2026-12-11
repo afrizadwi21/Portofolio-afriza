@@ -3,42 +3,37 @@
 ## Visual Identity & Philosophy
 
 - **Mode**: Experience & Persuade.
-- **Theme**: Dark Minimalist Editorial with Lime & Blue Accents.
-- **Atmosphere**: Technical yet tactile, calm charcoal background, crisp wireframe particle canvas, sharp monospace tags, and punchy editorial headings.
+- **Theme**: 1970s Screenprint Vintage Poster (Day & Night Runs).
+- **Atmosphere**: Warm cream paper stock, bold ink outlines, alternating full-bleed color floods (mustard, cream, deep teal, rust), rounded Cooper-style display headings (`Caprasimo`), warm slab-serif body copy (`Bitter`), and vintage typewriter code (`Courier Prime`).
 
 ## Color Tokens
 
-### Dark Mode (Default)
-- `--bg`: `#0b0c0d` (Deep charcoal canvas)
-- `--bg2`: `#131517` (Elevated card & surface background)
-- `--fg`: `#f4f5f2` (Crisp off-white text)
-- `--mut`: `#8b9096` (Muted secondary text, contrast ≥ 4.5:1)
-- `--line`: `rgba(255, 255, 255, 0.09)` (Subtle surface dividers & borders)
-- `--glass`: `rgba(255, 255, 255, 0.04)` (Translucent chips & badges)
-- `--acc`: `#c6ff3d` (Electric Lime, high energy primary accent)
-- `--acc-ink`: `#0b0c0d` (Dark text on lime buttons)
-- `--blue`: `#5b8cff` (Soft atmospheric blue secondary)
+### Light Mode (Day Print Run — Default)
+- `--bg`: `#f3e6c6` (Warm cream paper stock)
+- `--bg2`: `#fbf3dc` (Lighter cream card stock)
+- `--fg`: `#2b1810` (Brown-black screenprint ink)
+- `--mut`: `#5c3d2e` (Warm sepia muted text, contrast >= 4.5:1)
+- `--ink`: `#2b1810` (Crisp 2px card/control ink outline)
+- `--acc`: `#b8400f` (Rust-orange primary ink)
+- `--acc-ink`: `#fbf3dc` (Cream text on accent)
+- `--mustard`: `#e9a820` (Hero & Contact flood)
+- `--teal`: `#0e4f4c` (Projects flood)
+- `--rust`: `#9b330b` (Skills & Journey flood)
 
-### Light Mode
-- `--bg`: `#f5f6f2` (Warm porcelain canvas)
-- `--bg2`: `#ffffff` (Crisp card background)
-- `--fg`: `#0e0f10` (Near-black body copy)
-- `--mut`: `#5d6269` (Charcoal secondary text, contrast compliant)
-- `--line`: `rgba(0, 0, 0, 0.1)` (Delicate line dividers)
-- `--glass`: `rgba(0, 0, 0, 0.035)` (Light translucent badges)
-- `--acc`: `#4d7a00` (Deep lime/olive accent ensuring AA contrast)
-- `--acc-ink`: `#ffffff` (White text on accent)
-- `--blue`: `#2f5bd8` (Royal blue secondary accent)
+### Dark Mode (Night Print Run)
+- `--bg`: `#1f130d` (Deep aubergine-brown stock)
+- `--bg2`: `#2a1b13` (Warm espresso card stock)
+- `--fg`: `#f3e6c6` (Warm cream ink)
+- `--mut`: `#d1bc9a` (Warm sand muted text, contrast >= 4.5:1)
+- `--ink`: `#f3e6c6` (Cream card/control outline)
+- `--acc`: `#ff7a3d` (Luminous tangerine accent)
+- `--acc-ink`: `#1f130d` (Dark ink on accent)
+- `--mustard`: `#3a260e` (Deep toasted mustard flood)
+- `--teal`: `#0e3533` (Deep night teal flood)
+- `--rust`: `#3c180d` (Deep night rust flood)
 
 ## Typography
 
-- **Display & Headings**: Space Grotesk (Weights: 600, 700; Tight tracking: -0.035em to -0.05em)
-- **Body**: Space Grotesk (Weights: 400, 500; Line height: 1.6)
-- **Technical & Labels**: JetBrains Mono (Weights: 400, 500; Uppercase tracking: 0.1em to 0.14em)
-
-## Motion & Tactility
-
-- Canvas particle field with cursor evasion, accent spring lines, and click ripple shockwaves.
-- View Transitions API expanding circular wipe on theme toggle.
-- Synchronized smooth marquee ticker with pause-on-hover.
-- Full respect for `prefers-reduced-motion: reduce`.
+- **Display & Headings**: `Caprasimo` (Weight: 400; rounded 1970s Cooper-style display voice)
+- **Body**: `Bitter` (Weights: 400, 500, 600, 700; warm slab-serif body copy)
+- **Code & Technical Ledger**: `Courier Prime` (Weights: 400, 700; CodePlayground & credential IDs)
