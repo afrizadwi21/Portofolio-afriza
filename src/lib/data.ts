@@ -221,6 +221,18 @@ export const TECH_LANES: TechLane[] = [
 
 export const CERTIFICATES: CertificateItem[] = [
   {
+    id: "wpu-fullstack-go-reactjs",
+    title: "Fullstack Go ReactJS: Sistem Project Management",
+    issuer: "WPU Course",
+    credentialId: "60LFHBK2",
+    year: "2026",
+    image: "/cert-60LFHBK2.png",
+    category: "Full-Stack Development",
+    description:
+      "Penyelesaian kelas Fullstack Go ReactJS membangun sistem manajemen proyek end-to-end dengan backend Golang, frontend ReactJS, dan sertifikat kredensial digital terverifikasi WPU Course.",
+    verifyUrl: "https://learn.wpucourse.id/certificate/60LFHBK2",
+  },
+  {
     id: "cisco-computer-hardware-basics",
     title: "Computer Hardware Basics",
     issuer: "Cisco Networking Academy / SMK Negeri 4 Padalarang",
