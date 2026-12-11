@@ -13,6 +13,7 @@ export function Contact() {
         <TitleReveal
           text="Have an idea? Let’s build something meaningful."
           highlightWord="meaningful."
+          accentColor="var(--hl)"
           className="max-w-[14ch] mx-auto mb-6 !text-[clamp(40px,6.8vw,86px)] !leading-[1.04]"
         />
 
